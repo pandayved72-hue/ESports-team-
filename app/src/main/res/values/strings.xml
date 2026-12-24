@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">eSports Team</string>
+    <string name="tagline">ELITE FREE FIRE ARENA</string>
+    <string name="local_storage_notice">Local device mode active. Data is protected on-device with PBKDF2 password hashing and role checks. Cloud sync requires Firebase setup.</string>
+    <string name="upi_security_notice">Zero PIN/OTP storage: eSports Team never requests, logs, or stores your UPI PIN or OTP. All payments happen inside your UPI app for legitimate digital team services only.</string>
+    <string name="cd_hero_arena">Neon red esports tournament arena banner</string>
+    <string name="cd_player_avatar">Player cyber helmet avatar</string>
+    <string name="cd_mode_solo">Solo tournament mode artwork</string>
+    <string name="cd_mode_squad">Squad tournament mode artwork</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy_code">Copy credential</string>
+    <string name="cd_security_shield">Security verification badge</string>
+    <string name="cd_admin_panel">Admin command console</string>
+    <string name="cd_upi_qr">Official eSports Team UPI QR code</string>
+    <string name="error_invalid_email">Enter a valid email address.</string>
+    <string name="error_invalid_uid">Free Fire UID must be 8 to 12 digits.</string>
+    <string name="error_invalid_password">Password must be at least 8 characters.</string>
+    <string name="error_invalid_upi">Enter a valid UPI ID (example: name@upi).</string>
+</resources>

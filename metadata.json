@@ -1,0 +1,6 @@
+{
+  "name": "eSports Team",
+  "description": "Black and red neon esports tournament hub with Google Sign-In, Free Fire squad profiles, schedules, leaderboards, admin management, and compliant UPI service payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
